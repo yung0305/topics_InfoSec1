@@ -135,6 +135,7 @@ video{width:100%;border:4px solid var(--ink);border-radius:20px;background:#000}
 }
 </style></head>
 <body>
+</a>
 <header><h1 id="ttl"></h1><span class="stars">⭐ <b id="starN">0</b></span>
 <button class="hbtn" id="fsBtn" title="字變大">字 A+</button>
 <button class="hbtn" id="voiceBtn">🔊 自動唸：開</button>
@@ -297,4 +298,9 @@ $('#wsBtn').onclick=()=>{for(const x of SECS){x.s.classList.remove('on');x.b.cla
 show(SECS[0].id);
 if(window.speechSynthesis)speechSynthesis.onvoiceschanged=()=>{};
 </script>
-</body></html>
+</body>
+<a href="<?= getUrl() ?>?page=topics" target="_top"
+   style="display:inline-block;margin:10px;padding:10px 16px;background:#dfefff;
+          border-radius:8px;text-decoration:none;color:#333;font-size:20px;">
+  ⬅ 回主題資料夾
+</html>
